@@ -7,7 +7,7 @@ on:
         description: SecurePR repository providing the reusable tooling.
         required: false
         type: string
-        default: poncema4/SecurePR
+        default: poncema4/securepr
       tooling-ref:
         description: SecurePR ref to use for reusable tooling.
         required: false

@@ -5,7 +5,7 @@ SecurePR runs inside GitHub Actions, so the demo has two parts: a quick local ch
 ## One-time setup (local part)
 
 ```powershell
-cd SecurePR
+cd securepr
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1          # Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -26,12 +26,12 @@ Point out: precision is 100% (it never blocked a safe change), and the 6 false n
 
 Open these in the browser:
 
-1. **PASS:** PR #70 "demo: passing" (only adds README text): https://github.com/poncema4/SecurePR/pull/70, run #228 = success.
+1. **PASS:** PR #70 "demo: passing" (only adds README text): https://github.com/poncema4/securepr/pull/70, run #228 = success.
 2. **BLOCK:** PR #71 "demo: blocking", first commit adds `password = "demo_password"` in `demo_security_test.py`.
-   Run #229 = failure: https://github.com/poncema4/SecurePR/actions/runs/35016678949
+   Run #229 = failure: https://github.com/poncema4/securepr/actions/runs/35016678949
    Open the run summary: 1 blocking finding, rule `securepr-python-hardcoded-credential`, overall result `BLOCK`.
 3. **FIX, then PASS:** the second commit on the same PR removes the line.
-   Run #230 = success: https://github.com/poncema4/SecurePR/actions/runs/35017489283
+   Run #230 = success: https://github.com/poncema4/securepr/actions/runs/35017489283
 
 Point out: same pull request, BLOCK, fix, PASS. This is the lifecycle on slides 6 and 7.
 

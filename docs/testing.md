@@ -66,7 +66,7 @@ Add the reusable workflow to a repository you own or are authorized to assess:
 ```yaml
 jobs:
   securepr:
-    uses: poncema4/SecurePR/.github/workflows/reusable-security.yml@main
+    uses: poncema4/securepr/.github/workflows/reusable-security.yml@main
 ```
 
 For stronger reproducibility, pin the workflow to a reviewed SecurePR commit SHA.

@@ -30,7 +30,7 @@ jobs:
       - name: Checkout SecurePR tooling at PR commit
         uses: actions/checkout@v6
         with:
-          repository: poncema4/SecurePR
+          repository: poncema4/securepr
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
           path: .securepr-tooling
           sparse-checkout: |
