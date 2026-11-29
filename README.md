@@ -216,3 +216,4 @@ The complete security gate runs through GitHub Actions. For setup, reusable-work
 - [Security Requirements](docs/security-requirements.md)
 - [Threat Model](docs/threat-model.md)
 - [Accuracy Methodology](docs/accuracy/methodology.md)
+- [Live Demo](docs/DEMO.md)
