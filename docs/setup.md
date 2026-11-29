@@ -62,7 +62,7 @@ on:
 
 jobs:
   securepr:
-    uses: poncema4/SecurePR/.github/workflows/reusable-security.yml@main
+    uses: poncema4/securepr/.github/workflows/reusable-security.yml@main
 ```
 
 For reproducibility and stronger supply-chain control, pin the reusable workflow to a reviewed SecurePR commit SHA instead of `main`.
